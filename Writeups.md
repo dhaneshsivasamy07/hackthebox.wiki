@@ -1,4 +1,3 @@
-## WriteUps
 Writeups are provided with `flowchart` and `text` formats
 The Writeups will be released after analyzing other players writeups and clustering the apt way(s)
 FlowCharts will be the fresh release which will be followed by me to complete the machine
