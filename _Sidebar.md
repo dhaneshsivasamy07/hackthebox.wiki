@@ -1,3 +1,3 @@
-- [Writeups](https://github.com/cyberwr3nch/hackthebox/wiki/_Writeups)
+- [Writeups](https://github.com/cyberwr3nch/hackthebox/wiki/Writeups)
 - Notes
 - Ports Pentesting
